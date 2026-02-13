@@ -1,0 +1,96 @@
+/* Общие стили */
+body {
+    font-family: Arial, sans-serif; /* начертание шрифта */
+    background-color: #f0f0f0;
+    margin: 20px;
+}
+
+/* Список товаров */
+.product-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Карточка товара */
+.product {
+    background-color: white;
+    padding: 15px;
+    border: 1px solid #ccc;
+    width: 200px;
+    text-align: center;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Изображение товара */
+.product img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+/* Название товара */
+#product-name {
+    font-weight: bold;        /* жирный шрифт */
+    color: red;               /* красный цвет */
+    font-size: 18px;          /* размер шрифта */
+}
+
+/* Цена товара */
+#product-price {
+    font-style: italic;       /* курсив */
+    color: green;             /* зелёный цвет */
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+/* Кнопка */
+#submit-button {
+    background-color: lightblue;
+    color: black;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+}
+.product button {
+    margin: 5px 5px 0 0;
+    padding: 5px 10px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.product button.edit-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+}
+
+.product button.delete-button {
+    background-color: #f44336;
+    color: white;
+    border: none;
+}
+/* Кнопки внутри корзины */
+#cart-list button {
+    margin-left: 10px;
+    background-color: #f44336;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 3px 6px;
+    font-size: 12px;
+}
+
+#clear-cart {
+    margin-top: 10px;
+    background-color: #2196F3;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 6px 12px;
+    font-size: 14px;
+}
+

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Каталог товаров</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <h1>Каталог товаров</h1>
+
+    <form id="product-form">
+        <input type="text" id="product-name" placeholder="Название товара">
+        <input type="number" id="product-price" placeholder="Цена">
+        <button type="submit" id="submit-button">Добавить</button>
+    </form>
+
+    <div class="product-list"></div>
+
+    <h2>Корзина</h2>
+    <ul id="cart-list"></ul>
+    <button id="clear-cart">Очистить корзину</button>
+
+    <h2>Недавно просмотренные товары</h2>
+    <ul id="last-viewed-list"></ul>
+
+    <script src="/static/scripts/script.js"></script>
+</body>
+</html>
